@@ -1,0 +1,17 @@
+# DataBase File
+db_file:
+  file_name: "./db_info.db"
+init_user:
+  id: -1
+  name: "sample"
+  password: "password"
+init_condition:
+  num: 10
+  type: 2
+  dig: 1
+min:
+  num: 4
+  dig: 1
+max:
+  num: 20
+  dig: 2
